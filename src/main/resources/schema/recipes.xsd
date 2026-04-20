@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <xs:element name="recipes">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="recipe" type="RecipeType" minOccurs="0" maxOccurs="unbounded"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:complexType name="RecipeType">
+        <xs:sequence>
+            <xs:element name="title" type="xs:string"/>
+            <xs:element name="cuisineTypes" type="CuisineTypesType"/>
+            <xs:element name="difficultyLevel" type="DifficultyLevelType"/>
+        </xs:sequence>
+        <xs:attribute name="id" type="xs:positiveInteger" use="required"/>
+    </xs:complexType>
+
+    <xs:complexType name="CuisineTypesType">
+        <xs:sequence>
+            <xs:element name="cuisineType" type="CuisineTypeEnum" minOccurs="2" maxOccurs="2"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:simpleType name="DifficultyLevelType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="Beginner"/>
+            <xs:enumeration value="Intermediate"/>
+            <xs:enumeration value="Advanced"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="CuisineTypeEnum">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="Italian"/>
+            <xs:enumeration value="Asian"/>
+            <xs:enumeration value="French"/>
+            <xs:enumeration value="Mexican"/>
+            <xs:enumeration value="Mediterranean"/>
+            <xs:enumeration value="Indian"/>
+            <xs:enumeration value="American"/>
+            <xs:enumeration value="Japanese"/>
+            <xs:enumeration value="Chinese"/>
+            <xs:enumeration value="Greek"/>
+            <xs:enumeration value="Spanish"/>
+            <xs:enumeration value="Thai"/>
+            <xs:enumeration value="Middle Eastern"/>
+            <xs:enumeration value="British"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+</xs:schema>

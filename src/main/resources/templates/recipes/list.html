@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('All Recipes')}"></head>
+<body>
+<nav th:replace="~{fragments/layout :: navbar}"></nav>
+
+<div class="container py-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="fw-bold mb-0"><i class="bi bi-list-ul me-2 text-success"></i>All Recipes</h2>
+        <a th:href="@{/recipes/add}" class="btn btn-success">
+            <i class="bi bi-plus-circle me-1"></i>Add Recipe
+        </a>
+    </div>
+
+    <div th:if="${success}" class="alert alert-success alert-dismissible fade show">
+        <span th:text="${success}"></span>
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+
+    <div th:if="${recipes.isEmpty()}" class="text-center py-5 text-muted">
+        <i class="bi bi-journal-x display-1"></i>
+        <p class="mt-2">No recipes found. <a th:href="@{/recipes/add}">Add one!</a></p>
+    </div>
+
+    <div class="row g-3" th:unless="${recipes.isEmpty()}">
+        <div class="col-md-6 col-lg-4" th:each="recipe : ${recipes}">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title fw-semibold" th:text="${recipe.title}">Title</h5>
+                    <p class="mb-1">
+                        <span class="badge bg-secondary me-1" th:text="${recipe.cuisineType1}"></span>
+                        <span class="badge bg-secondary" th:text="${recipe.cuisineType2}"></span>
+                    </p>
+                    <p class="mb-0">
+                        <span th:class="'badge badge-difficulty-' + ${recipe.difficultyLevel}"
+                              th:text="${recipe.difficultyLevel}">Level</span>
+                    </p>
+                </div>
+                <div class="card-footer bg-transparent">
+                    <a th:href="@{/recipes/{id}(id=${recipe.id})}" class="btn btn-sm btn-outline-success w-100">
+                        <i class="bi bi-eye me-1"></i>View Details
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

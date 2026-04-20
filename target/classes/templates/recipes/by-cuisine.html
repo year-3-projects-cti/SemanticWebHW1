@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Recipes by Cuisine')}"></head>
+<body>
+<nav th:replace="~{fragments/layout :: navbar}"></nav>
+
+<div class="container py-4">
+    <h2 class="fw-bold mb-4"><i class="bi bi-funnel me-2 text-success"></i>Filter Recipes by Cuisine</h2>
+    <small class="text-muted d-block mb-3">Uses XPath to retrieve matching recipes</small>
+
+    <div class="card p-4 mb-4">
+        <form th:action="@{/recipes/by-cuisine}" method="get" class="row g-2 align-items-end">
+            <div class="col-sm-8">
+                <label class="form-label fw-semibold">Select Cuisine Type</label>
+                <select name="cuisineType" class="form-select form-select-lg">
+                    <option value="">-- Choose a cuisine --</option>
+                    <option th:each="ct : ${cuisineTypes}"
+                            th:value="${ct}"
+                            th:text="${ct}"
+                            th:selected="${ct == selectedCuisine}">
+                    </option>
+                </select>
+            </div>
+            <div class="col-sm-4">
+                <button type="submit" class="btn btn-success btn-lg w-100">
+                    <i class="bi bi-search me-1"></i>Search
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <div th:if="${selectedCuisine != null}">
+        <h5 class="mb-3">
+            Results for <span class="badge bg-secondary fs-6" th:text="${selectedCuisine}"></span>
+            <span class="text-muted ms-2 fs-6" th:text="'(' + ${recipes != null ? recipes.size() : 0} + ' recipes)'"></span>
+        </h5>
+
+        <div th:if="${recipes == null or recipes.isEmpty()}" class="alert alert-warning">
+            No recipes found for this cuisine type.
+        </div>
+
+        <div class="row g-3" th:unless="${recipes == null or recipes.isEmpty()}">
+            <div class="col-md-6 col-lg-4" th:each="recipe : ${recipes}">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title fw-semibold" th:text="${recipe.title}">Title</h5>
+                        <p class="mb-1">
+                            <span class="badge bg-secondary me-1" th:text="${recipe.cuisineType1}"></span>
+                            <span class="badge bg-secondary" th:text="${recipe.cuisineType2}"></span>
+                        </p>
+                        <span th:class="'badge badge-difficulty-' + ${recipe.difficultyLevel}"
+                              th:text="${recipe.difficultyLevel}"></span>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <a th:href="@{/recipes/{id}(id=${recipe.id})}" class="btn btn-sm btn-outline-success w-100">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

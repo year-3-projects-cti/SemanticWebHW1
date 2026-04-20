@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Home')}"></head>
+<body>
+<nav th:replace="~{fragments/layout :: navbar}"></nav>
+
+<div class="container py-4">
+    <div class="page-header text-center">
+        <h1 class="display-5 fw-bold"><i class="bi bi-egg-fried me-2"></i>Recipe Recommender</h1>
+        <p class="lead mb-0">Discover recipes tailored to your cooking skill and cuisine preferences</p>
+    </div>
+
+    <!-- Stats -->
+    <div class="row g-3 mb-4">
+        <div class="col-md-4">
+            <div class="card text-center p-4 h-100">
+                <i class="bi bi-journal-richtext display-4 text-success mb-2"></i>
+                <h2 class="display-6 fw-bold text-success" th:text="${recipeCount}">0</h2>
+                <p class="text-muted mb-0">Recipes Available</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card text-center p-4 h-100">
+                <i class="bi bi-people-fill display-4 text-primary mb-2"></i>
+                <h2 class="display-6 fw-bold text-primary" th:text="${userCount}">0</h2>
+                <p class="text-muted mb-0">Registered Users</p>
+            </div>
+        </div>
+        <div class="col-md-4 d-flex align-items-center">
+            <div class="card p-4 w-100 h-100" th:if="${firstUser != null}">
+                <h6 class="text-muted mb-1"><i class="bi bi-person-check me-1"></i>First User</h6>
+                <h5 class="fw-bold mb-1" th:text="${firstUser.name + ' ' + firstUser.surname}">-</h5>
+                <p class="mb-0 small">
+                    Skill: <span class="badge bg-success" th:text="${firstUser.cookingSkillLevel}"></span>
+                    &nbsp; Cuisine: <span class="badge bg-secondary" th:text="${firstUser.preferredCuisineType}"></span>
+                </p>
+            </div>
+            <div class="card p-4 w-100 h-100 text-center" th:unless="${firstUser != null}">
+                <p class="text-muted mb-2">No users yet.</p>
+                <a th:href="@{/users/add}" class="btn btn-sm btn-outline-primary">Add a user</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick actions -->
+    <h4 class="mb-3 fw-semibold">Quick Actions</h4>
+    <div class="row g-3">
+        <div class="col-sm-6 col-lg-3">
+            <a th:href="@{/recipes}" class="text-decoration-none">
+                <div class="card p-3 text-center h-100">
+                    <i class="bi bi-list-ul fs-1 text-success mb-2"></i>
+                    <strong>Browse Recipes</strong>
+                    <small class="text-muted d-block">View all recipes</small>
+                </div>
+            </a>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+            <a th:href="@{/recommendations/skill}" class="text-decoration-none">
+                <div class="card p-3 text-center h-100">
+                    <i class="bi bi-bar-chart fs-1 text-warning mb-2"></i>
+                    <strong>By Skill Level</strong>
+                    <small class="text-muted d-block">Recipes matching your skill</small>
+                </div>
+            </a>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+            <a th:href="@{/recommendations/full}" class="text-decoration-none">
+                <div class="card p-3 text-center h-100">
+                    <i class="bi bi-award fs-1 text-danger mb-2"></i>
+                    <strong>Full Recommendation</strong>
+                    <small class="text-muted d-block">Skill + cuisine type</small>
+                </div>
+            </a>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+            <a th:href="@{/recipes/display}" class="text-decoration-none">
+                <div class="card p-3 text-center h-100">
+                    <i class="bi bi-palette fs-1 text-info mb-2"></i>
+                    <strong>XSL Display</strong>
+                    <small class="text-muted d-block">Color-coded recipe table</small>
+                </div>
+            </a>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

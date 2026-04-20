@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<recipes>
+   <recipe id="1">
+      <title>Creamy pumpkin pasta</title>
+      <cuisineTypes>
+         <cuisineType>Mediterranean</cuisineType>
+         <cuisineType>Italian</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Intermediate</difficultyLevel>
+   </recipe>
+   <recipe id="2">
+      <title>Sausage, mustard &amp; apple hash</title>
+      <cuisineTypes>
+         <cuisineType>British</cuisineType>
+         <cuisineType>Spanish</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Advanced</difficultyLevel>
+   </recipe>
+   <recipe id="3">
+      <title>Mushroom stroganoff</title>
+      <cuisineTypes>
+         <cuisineType>British</cuisineType>
+         <cuisineType>Japanese</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Intermediate</difficultyLevel>
+   </recipe>
+   <recipe id="4">
+      <title>App onlyButternut squash &amp; white bean tagliatelle. This is a premium piece of content available to subscribed users.</title>
+      <cuisineTypes>
+         <cuisineType>Thai</cuisineType>
+         <cuisineType>Mexican</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Advanced</difficultyLevel>
+   </recipe>
+   <recipe id="5">
+      <title>Beetroot &amp; feta pasta</title>
+      <cuisineTypes>
+         <cuisineType>Greek</cuisineType>
+         <cuisineType>Chinese</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Beginner</difficultyLevel>
+   </recipe>
+   <recipe id="6">
+      <title>Pork &amp; apple burgers</title>
+      <cuisineTypes>
+         <cuisineType>French</cuisineType>
+         <cuisineType>Greek</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Advanced</difficultyLevel>
+   </recipe>
+   <recipe id="7">
+      <title>Mushroom soup</title>
+      <cuisineTypes>
+         <cuisineType>Italian</cuisineType>
+         <cuisineType>Mediterranean</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Intermediate</difficultyLevel>
+   </recipe>
+   <recipe id="8">
+      <title>Squash &amp; halloumi flatbreads with sweet chilli beetroot jam</title>
+      <cuisineTypes>
+         <cuisineType>Greek</cuisineType>
+         <cuisineType>Japanese</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Intermediate</difficultyLevel>
+   </recipe>
+   <recipe id="9">
+      <title>Simple squash risotto</title>
+      <cuisineTypes>
+         <cuisineType>Asian</cuisineType>
+         <cuisineType>American</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Intermediate</difficultyLevel>
+   </recipe>
+   <recipe id="10">
+      <title>App onlyCreamy beans. This is a premium piece of content available to subscribed users.</title>
+      <cuisineTypes>
+         <cuisineType>Spanish</cuisineType>
+         <cuisineType>Indian</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Intermediate</difficultyLevel>
+   </recipe>
+   <recipe id="11">
+      <title>Slow cooker spiced root &amp; lentil casserole</title>
+      <cuisineTypes>
+         <cuisineType>Italian</cuisineType>
+         <cuisineType>British</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Beginner</difficultyLevel>
+   </recipe>
+   <recipe id="12">
+      <title>Squash &amp; spinach fusilli with pecans</title>
+      <cuisineTypes>
+         <cuisineType>Chinese</cuisineType>
+         <cuisineType>American</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Advanced</difficultyLevel>
+   </recipe>
+   <recipe id="13">
+      <title>Easy vegetable curry</title>
+      <cuisineTypes>
+         <cuisineType>Spanish</cuisineType>
+         <cuisineType>Mediterranean</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Intermediate</difficultyLevel>
+   </recipe>
+   <recipe id="14">
+      <title>Sausage &amp; butternut squash shells</title>
+      <cuisineTypes>
+         <cuisineType>Indian</cuisineType>
+         <cuisineType>Asian</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Beginner</difficultyLevel>
+   </recipe>
+   <recipe id="15">
+      <title>Autumn vegetable soup with cheesy toasts</title>
+      <cuisineTypes>
+         <cuisineType>Greek</cuisineType>
+         <cuisineType>Spanish</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Advanced</difficultyLevel>
+   </recipe>
+   <recipe id="16">
+      <title>Mushroom &amp; sausage pasta</title>
+      <cuisineTypes>
+         <cuisineType>Chinese</cuisineType>
+         <cuisineType>Mexican</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Advanced</difficultyLevel>
+   </recipe>
+   <recipe id="17">
+      <title>Creamy pumpkin &amp; lentil soup</title>
+      <cuisineTypes>
+         <cuisineType>Asian</cuisineType>
+         <cuisineType>Middle Eastern</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Intermediate</difficultyLevel>
+   </recipe>
+   <recipe id="18">
+      <title>Curried parsnip soup</title>
+      <cuisineTypes>
+         <cuisineType>Indian</cuisineType>
+         <cuisineType>Italian</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Advanced</difficultyLevel>
+   </recipe>
+   <recipe id="19">
+      <title>Red onion gravy</title>
+      <cuisineTypes>
+         <cuisineType>Indian</cuisineType>
+         <cuisineType>Greek</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Beginner</difficultyLevel>
+   </recipe>
+   <recipe id="20">
+      <title>Butternut squash pilaf</title>
+      <cuisineTypes>
+         <cuisineType>Greek</cuisineType>
+         <cuisineType>French</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Beginner</difficultyLevel>
+   </recipe>
+   <recipe id="21">
+      <title>Sausage &amp; maple swede traybake</title>
+      <cuisineTypes>
+         <cuisineType>Greek</cuisineType>
+         <cuisineType>Indian</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Intermediate</difficultyLevel>
+   </recipe>
+   <recipe id="22">
+      <title>Cauliflower mac &amp; cheese</title>
+      <cuisineTypes>
+         <cuisineType>Japanese</cuisineType>
+         <cuisineType>Italian</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Advanced</difficultyLevel>
+   </recipe>
+   <recipe id="23">
+      <title>Mustardy pork &amp; apples</title>
+      <cuisineTypes>
+         <cuisineType>Thai</cuisineType>
+         <cuisineType>Asian</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Intermediate</difficultyLevel>
+   </recipe>
+   <recipe id="24">
+      <title>App onlyConfit tomatoes with creamy beans. This is a premium piece of content available to subscribed users.</title>
+      <cuisineTypes>
+         <cuisineType>Greek</cuisineType>
+         <cuisineType>Mediterranean</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Beginner</difficultyLevel>
+   </recipe>
+   <recipe id="25">
+      <title>Savour the season</title>
+      <cuisineTypes>
+         <cuisineType>Chinese</cuisineType>
+         <cuisineType>French</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Beginner</difficultyLevel>
+   </recipe>
+   <recipe id="26">
+      <title>test 1</title>
+      <cuisineTypes>
+         <cuisineType>Mediterranean</cuisineType>
+         <cuisineType>Mexican</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Intermediate</difficultyLevel>
+   </recipe>
+</recipes>

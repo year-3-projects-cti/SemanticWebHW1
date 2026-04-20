@@ -1,0 +1,12 @@
+com\recipes\controller\RecommendationController.class
+com\recipes\controller\UserController.class
+com\recipes\service\ScraperService.class
+com\recipes\controller\HomeController.class
+com\recipes\model\User.class
+com\recipes\service\XmlService.class
+com\recipes\service\XPathQueryService.class
+com\recipes\service\XslTransformService.class
+com\recipes\RecipesApplication.class
+com\recipes\controller\RecipeController.class
+com\recipes\model\Recipe.class
+com\recipes\util\Constants.class
